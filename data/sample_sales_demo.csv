@@ -1,0 +1,31 @@
+Order ID,Order Date,Region,Category,Sub-Category,Product Name,Sales,Profit,Quantity
+US-001,2024-01-04,West,Furniture,Chairs,Ergonomic Office Chair,420,84,2
+US-002,2024-01-12,East,Technology,Phones,Wireless Phone,699,125,3
+US-003,2024-01-18,Central,Office Supplies,Binders,Compact Binder Set,46,12,4
+US-004,2024-02-03,South,Furniture,Tables,Writing Desk,310,31,1
+US-005,2024-02-11,West,Technology,Accessories,USB-C Dock,148,52,2
+US-006,2024-02-23,East,Office Supplies,Paper,Recycled Paper Pack,32,14,4
+US-007,2024-03-02,Central,Technology,Phones,Office Headset,215,58,3
+US-008,2024-03-15,South,Office Supplies,Storage,Desk Organizer,88,22,2
+US-009,2024-03-27,West,Furniture,Bookcases,Oak Bookcase,520,62,1
+US-010,2024-04-05,East,Technology,Accessories,Wireless Keyboard,96,34,2
+US-011,2024-04-19,Central,Furniture,Chairs,Task Chair,275,48,1
+US-012,2024-04-28,South,Office Supplies,Binders,Presentation Binder,54,16,6
+US-013,2024-05-07,West,Technology,Phones,Mobile Phone,830,166,2
+US-014,2024-05-18,East,Furniture,Tables,Conference Table,640,45,1
+US-015,2024-05-26,Central,Office Supplies,Paper,Printer Paper Case,62,21,5
+US-016,2024-06-03,South,Technology,Accessories,Monitor Stand,125,41,2
+US-017,2024-06-14,West,Office Supplies,Storage,File Cabinet,190,38,1
+US-018,2024-06-29,East,Technology,Phones,Desk Phone,345,77,3
+US-019,2024-07-08,Central,Furniture,Chairs,Mesh Office Chair,390,68,2
+US-020,2024-07-21,South,Office Supplies,Binders,Archive Binder Pack,38,9,3
+US-021,2024-08-02,West,Technology,Accessories,Wireless Mouse,74,25,2
+US-022,2024-08-17,East,Office Supplies,Paper,Notepad Bundle,28,11,4
+US-023,2024-09-04,Central,Technology,Phones,Conference Speaker,470,103,2
+US-024,2024-09-19,South,Furniture,Bookcases,Modular Bookcase,410,52,1
+US-025,2024-10-06,West,Office Supplies,Storage,Desktop Organizer,96,29,3
+US-026,2024-10-20,East,Technology,Accessories,HD Webcam,180,61,2
+US-027,2024-11-03,Central,Furniture,Tables,Compact Work Table,225,19,1
+US-028,2024-11-18,South,Technology,Phones,Smartphone Bundle,920,184,2
+US-029,2024-12-05,West,Office Supplies,Paper,Premium Paper Ream,44,17,3
+US-030,2024-12-19,East,Furniture,Chairs,Executive Chair,580,105,2
